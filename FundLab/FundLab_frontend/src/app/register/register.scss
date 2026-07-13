@@ -1,0 +1,117 @@
+/* src/app/login/login.component.css */
+h2{
+  color: #a0c2e0; 
+}
+/* 1. The Centering Wrapper */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  min-height: 100vh; /* The magic line for vertical centering */
+  width: 100%;
+  
+  background: transparent; /* Lets the global background show through */
+}
+
+/* 2. The Form Card (Keep your existing styles here!) */
+form {
+  width: 100%;
+  max-width: 420px;
+  padding: 3rem 2.5rem;
+  background-color: rgba(8, 17, 34, 0.85); 
+  backdrop-filter: blur(8px); 
+  border: 1px solid #142440;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.8), 0 0 15px rgba(0, 210, 255, 0.05);
+}
+
+/* ... Keep all your existing CSS for labels, inputs, and buttons below here ... */
+/* =========================================
+   3. INPUTS & LABELS
+   ========================================= */
+form div {
+  margin-bottom: 1.8rem;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-bottom: 0.6rem;
+  font-weight: 600;
+  color: #a0c2e0; /* Muted blue-grey */
+  font-size: 0.95rem;
+  letter-spacing: 0.5px;
+}
+
+input {
+  /* Darker background for inputs */
+  background-color: rgba(4, 9, 20, 0.9);
+  color: #ffffff;
+  padding: 0.9rem 1rem;
+  border: 2px solid #142440;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+/* Neon Cyan Glow matching the logo */
+input:focus {
+  outline: none;
+  border-color: #00d2ff;
+  box-shadow: 0 0 12px rgba(0, 210, 255, 0.25);
+}
+
+/* =========================================
+   4. BUTTON STYLING
+   ========================================= */
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0; /* Overrides the form div margin */
+}
+
+.button-group button {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+/* Submit Button (Ghost / Outline style) */
+button[type="submit"] {
+  background-color: transparent;
+  color: #00d2ff; /* Cyan */
+  border: 2px solid #00d2ff;
+}
+
+button[type="submit"]:hover {
+  background-color: rgba(0, 210, 255, 0.1);
+  box-shadow: 0 4px 15px rgba(0, 210, 255, 0.2);
+  transform: translateY(-2px);
+}
+
+/* Register Button (Gradient matching the logo's arrow) */
+#register {
+  background: linear-gradient(135deg, #00d2ff 0%, #005ae6 100%);
+  color: #ffffff;
+  border: none;
+  box-shadow: 0 6px 20px rgba(0, 90, 230, 0.4);
+}
+
+#register:hover {
+  box-shadow: 0 8px 25px rgba(0, 210, 255, 0.5);
+  transform: translateY(-2px);
+}
+
+/* Active Click State for both buttons */
+.button-group button:active {
+  transform: translateY(1px) !important;
+}

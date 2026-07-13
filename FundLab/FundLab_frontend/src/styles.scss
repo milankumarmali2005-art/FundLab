@@ -1,0 +1,33 @@
+// /* You can add global styles to this file, and also import other style files */
+// body {
+//   /* 1. Set the image path (can be a local file or a web URL) */
+//   background-image: url('assets/Gemini_Generated_Image_u6k2ucu6k2ucu6k2.png');
+  
+//   /* 2. Prevent the image from repeating like a tile */
+//   background-repeat: no-repeat;
+  
+//   /* 3. Scale the image to cover the entire background area completely */
+//   background-size: cover;
+  
+//   /* 4. Center the image so the middle is always visible */
+//   background-position: center center;
+  
+//   /* Optional: Keep the background fixed in place when scrolling */
+//   background-attachment: fixed;
+// }
+
+/* src/styles.css */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%; /* Ensures the body covers the full screen */
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  
+  /* Your global background */
+  //background-image: url('assets/Gemini_Generated_Image_r4k5m6r4k5m6r4k5.png'); /* Verify your path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-color: #001135; /* Fallback color */
+}

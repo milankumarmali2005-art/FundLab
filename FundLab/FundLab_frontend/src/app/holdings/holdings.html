@@ -1,0 +1,70 @@
+<div class="holdings-container">
+  
+  <div class="portfolio-summary">
+    <h2>My Portfolio</h2>
+    <div class="summary-grid">
+      <div class="summary-box">
+        <span class="label">Invested Amount</span>
+        <h3 class="value-muted">₹{{ totalInvested }}</h3>
+      </div>
+      <div class="summary-box">
+        <span class="label">Current Value</span>
+        <h3 class="value-highlight">₹{{ totalCurrentValue }}</h3>
+      </div>
+      <div class="summary-box">
+        <span class="label">Total Returns</span>
+        <h3 [class.profit]="totalReturns >= 0" [class.loss]="totalReturns < 0">
+          {{ totalReturns >= 0 ? '+' : '' }}₹{{ totalReturns }} 
+          <span class="percent">({{ totalReturnsPercent }}%)</span>
+        </h3>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="section-title">Your Funds</h3>
+
+  <div class="holdings-list">
+    @for (fund of holdingsData; track fund.holding_id) {
+      <div class="holding-card" (click)="toggle()" style="cursor: pointer;">
+        <div class="card-header">
+          <h4 class="fund-name">Scheme Code: {{ fund.scheme_code }}</h4>
+          <span class="badge">Folio: {{ fund.folio_id }}</span>
+        
+        </div>
+        
+        <div class="card-body">
+          <div class="data-column">
+            <span class="label">Units</span>
+            <span class="value">{{ fund.units }}</span>
+          </div>
+          <div class="data-column">
+            <span class="label">Invested</span>
+            <span class="value">₹{{ fund.invested_amount }}</span>
+          </div>
+          <div class="data-column">
+            <span class="label">Current</span>
+            <span class="value">₹{{ fund.current_value }}</span>
+          </div>
+          <div class="data-column right-align">
+            <span class="label">Returns</span>
+            <span class="value" [class.profit]="fund.calculated_returns! >= 0" [class.loss]="fund.calculated_returns! < 0">
+              {{ fund.calculated_returns! >= 0 ? '+' : '' }}{{ fund.calculated_percent }}%
+            </span>
+          </div>
+        </div>
+          @if(issell){
+           <div class="action-drawer">
+            <button class="btn-action btn-buy" (click)="buy(fund); $event.stopPropagation()">
+              Buy More
+            </button>
+            <button class="btn-action btn-sell" (click)="sell(fund); $event.stopPropagation()">
+              Sell Units
+            </button>
+          </div>
+            
+          }
+      </div>
+    }
+  </div>
+
+</div>

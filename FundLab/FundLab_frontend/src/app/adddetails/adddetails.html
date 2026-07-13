@@ -1,0 +1,41 @@
+<div class="details-container">
+  
+  <form [formGroup]="Adddeatails" (ngSubmit)="onSubmit()">
+    <h2>Add Details</h2>
+    <div>
+      <label for="f_name">First Name:</label>
+      <input id="f_name" type="text" formControlName="f_name" placeholder="First Name">
+    </div>
+
+    <div>
+      <label for="m_name">Middle Name:</label>
+      <input id="m_name" type="text" formControlName="m_name" placeholder="Middle Name">
+    </div>
+
+    <div>
+      <label for="l_name">Last Name:</label>
+      <input id="l_name" type="text" formControlName="l_name" placeholder="Last Name">
+    </div>
+
+    <div>
+      <label for="mobile">Mobile Number:</label>
+      <input id="mobile" type="number" formControlName="mobile" placeholder="Mobile Number">
+    </div>
+
+    <div>
+      <label for="pan">PAN Number:</label>
+      <input id="pan" type="text" formControlName="pan" placeholder="PAN Number">
+    </div>
+
+    <div>
+      <label for="t_pin">Transaction Pin:</label>
+      <input id="t_pin" type="t_pin" formControlName="t_pin" placeholder="Enter Transaction Pin">
+    </div>
+
+    <div class="button-group">
+      <button type="submit" id="submit">Submit</button>
+     
+    </div>
+
+  </form>
+</div>

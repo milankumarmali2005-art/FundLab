@@ -1,0 +1,48 @@
+<div class="search-bar">
+  <input 
+    type="text" 
+    [(ngModel)]="searchstr" 
+    placeholder="Search for a scheme..." 
+    class="search-input"
+    (keyup.enter)="search()" 
+    (input)="search()"
+  />
+  
+  <button class="btn-search" (click)="search()">Search</button>
+</div>
+<div class="card-container">
+  @for (row of tableData; track row) {
+    <div class="fund-card" (click)="goToInvest(row)" style="cursor: pointer;">
+      <div class="card-header">
+        <h3 class="scheme-name">{{ row.scheme_name }}</h3>
+        <span class="badge">{{ row.scheme_category }}</span>
+      </div>
+      
+      <div class="card-body">
+        <div class="info-row">
+          <span class="label">Fund House</span>
+          <span class="value">{{ row.fund_house }}</span>
+        </div>
+        <div class="info-row">
+          <span class="label">Scheme Code</span>
+          <span class="value">{{ row.scheme_code }}</span>
+        </div>
+        <div class="info-row">
+          <span class="label">Type</span>
+          <span class="value">{{ row.scheme_type }}</span>
+        </div>
+      </div>
+
+      <div class="card-footer">
+        <div class="nav-block">
+          <span class="label">NAV</span>
+          <h4 class="nav-value">₹{{ row.nav }}</h4>
+        </div>
+        <div class="date-block">
+          <span class="label">As of</span>
+          <h6 class="nav-date">{{ row.nav_date }}</h6>
+        </div>
+      </div>
+    </div>
+  }
+</div>

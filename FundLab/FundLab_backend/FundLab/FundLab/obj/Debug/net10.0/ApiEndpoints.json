@@ -1,0 +1,230 @@
+[
+  {
+    "ContainingType": "portfolioTracker.Controllers.porfolioController",
+    "Method": "Addmoney",
+    "RelativePath": "api/porfolio/addMoney",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "a",
+        "Type": "portfolioTracker.modelclass.ReqMoadalClass.AddMoney",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "portfolioTracker.Controllers.porfolioController",
+    "Method": "folio",
+    "RelativePath": "api/porfolio/folioCreation",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "f",
+        "Type": "portfolioTracker.modelclass.ReqMoadalClass.folioCreation",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "portfolioTracker.Controllers.porfolioController",
+    "Method": "view_folio",
+    "RelativePath": "api/porfolio/folios",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "investor_id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "portfolioTracker.Controllers.porfolioController",
+    "Method": "getBalance",
+    "RelativePath": "api/porfolio/getBalance",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "investor_id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "t_pin",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "portfolioTracker.Controllers.porfolioController",
+    "Method": "Holdings",
+    "RelativePath": "api/porfolio/holdings",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "investor_id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "portfolioTracker.Controllers.porfolioController",
+    "Method": "invest",
+    "RelativePath": "api/porfolio/invest",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "i",
+        "Type": "portfolioTracker.modelclass.ReqMoadalClass.Invest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "portfolioTracker.Controllers.porfolioController",
+    "Method": "investor",
+    "RelativePath": "api/porfolio/investor",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "user_id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "portfolioTracker.Controllers.porfolioController",
+    "Method": "invest",
+    "RelativePath": "api/porfolio/registerInvestor",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "i",
+        "Type": "portfolioTracker.modelclass.ReqMoadalClass.RegInv",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "portfolioTracker.Controllers.porfolioController",
+    "Method": "regUser",
+    "RelativePath": "api/porfolio/RegUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "r",
+        "Type": "portfolioTracker.modelclass.ReqMoadalClass.RegUser",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "portfolioTracker.Controllers.porfolioController",
+    "Method": "getSchemes",
+    "RelativePath": "api/porfolio/Schemes",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "portfolioTracker.Controllers.porfolioController",
+    "Method": "sellMF",
+    "RelativePath": "api/porfolio/SellMF",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "s",
+        "Type": "portfolioTracker.modelclass.ReqMoadalClass.SellMF",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "portfolioTracker.Controllers.porfolioController",
+    "Method": "transactionHistory",
+    "RelativePath": "api/porfolio/Transactions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "investor_id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "portfolioTracker.Controllers.porfolioController",
+    "Method": "Index",
+    "RelativePath": "api/porfolio/Users",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "email",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "FundLab.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[FundLab.WeatherForecast, FundLab, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

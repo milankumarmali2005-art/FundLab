@@ -1,0 +1,59 @@
+<div class="invest-container">
+  <div class="invest-card">
+    
+    <div class="invest-header">
+      <h2>Invest in Fund</h2>
+      <h3 class="scheme-highlight">{{ schemeData.scheme_name }}</h3>
+      <div class="nav-info">
+        <span class="label">Current NAV:</span>
+        <span class="value">₹{{ schemeData.nav }}</span>
+      </div>
+    </div>
+
+    <form [formGroup]="investForm" (ngSubmit)="submitInvestment()" class="invest-body">
+      
+      <div class="form-group">
+        <label for="folio_id">Select Folio</label>
+        <select id="folio_id" formControlName="folio_id" class="custom-input">
+          <option value="" disabled selected>Choose a Folio...</option>
+          @for (folio of userFolios; track folio.id) {
+            <option [value]="folio.folio_id">{{ folio.folio_name }}</option>
+          }
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="amount">Investment Amount (₹)</label>
+        <input 
+          type="number" 
+          id="amount" 
+          formControlName="amount" 
+          placeholder="Enter amount..." 
+          class="custom-input"
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="tpin">Transaction PIN</label>
+        <input 
+          type="password" 
+          id="tpin" 
+          formControlName="tpin" 
+          placeholder="••••" 
+          maxlength="6"
+          class="custom-input"
+        >
+      </div>
+
+      @if (errorMessage) { <p class="error-text">{{ errorMessage }}</p> }
+      @if (successMessage) { <p class="success-text">{{ successMessage }}</p> }
+
+      <div class="action-group">
+        <button type="submit" class="btn-submit" [disabled]="isLoading">
+          {{ isLoading ? 'Processing...' : 'Confirm Investment' }}
+        </button>
+      </div>
+
+    </form>
+  </div>
+</div>

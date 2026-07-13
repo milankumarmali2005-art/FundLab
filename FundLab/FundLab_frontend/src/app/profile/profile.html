@@ -1,0 +1,43 @@
+<div class="profile-container">
+  <div class="profile-card">
+    
+    <div class="profile-header">
+      <div class="avatar">
+        {{ userProfile[0].firstName.charAt(0) }}{{ userProfile[0].lastName.charAt(0) }}
+      </div>
+      <h2 class="profile-name">
+        {{ userProfile[0].firstName }} {{ userProfile[0].middleName }} {{ userProfile[0].lastName }}
+      </h2>
+      <span class="badge">Investor</span>
+    </div>
+    
+    <div class="profile-body">
+      <div class="info-row">
+        <span class="label">Email Address</span>
+        <span class="value highlight">{{ userProfile[0].email }}</span>
+      </div>
+      
+      <div class="info-row">
+        <span class="label">Mobile Number</span>
+       
+          <span class="value">{{ userProfile[0].mobile }}</span>
+      
+      </div>
+      
+      <div class="info-row">
+        <span class="label">PAN Details</span>
+        @if (userProfile[0].pan) {
+          <span class="value">{{ userProfile[0].pan }}</span>
+        } @else {
+          <span class="value muted">Not Provided</span>
+        }
+      </div>
+    </div>
+
+    <div class="profile-actions">
+     
+      <button class="btn-logout" (click)="logout()">Logout</button>
+    </div>
+
+  </div>
+</div>

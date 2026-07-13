@@ -1,0 +1,6 @@
+@FundLab_HostAddress = http://localhost:5172
+
+GET {{FundLab_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

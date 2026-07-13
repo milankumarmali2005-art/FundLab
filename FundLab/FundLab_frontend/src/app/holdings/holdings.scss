@@ -1,0 +1,314 @@
+// /* Container Layout */
+// .holdings-container {
+//   padding: 40px 24px;
+//   max-width: 900px;
+//   margin: 0 auto;
+//   min-height: calc(100vh - 100px);
+//   background-color: #061121;
+//   font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+//   color: #ffffff;
+// }
+
+// /* ==========================================
+//    PORTFOLIO SUMMARY BOARD
+//    ========================================== */
+// .portfolio-summary {
+//   background: linear-gradient(145deg, #0a1b35 0%, #071326 100%);
+//   border: 1px solid #00b4d8;
+//   border-radius: 16px;
+//   padding: 24px 32px;
+//   margin-bottom: 40px;
+//   box-shadow: 0 8px 32px rgba(0, 180, 216, 0.15), 
+//               inset 0 0 15px rgba(0, 229, 255, 0.05);
+// }
+
+// .portfolio-summary h2 {
+//   margin: 0 0 20px 0;
+//   font-size: 1.5rem;
+//   letter-spacing: 0.5px;
+//   border-bottom: 1px solid rgba(0, 180, 216, 0.3);
+//   padding-bottom: 12px;
+// }
+
+// .summary-grid {
+//   display: grid;
+//   grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+//   gap: 24px;
+// }
+
+// .summary-box {
+//   display: flex;
+//   flex-direction: column;
+//   gap: 8px;
+// }
+
+// .summary-box h3 {
+//   margin: 0;
+//   font-size: 1.8rem;
+//   font-weight: 800;
+// }
+
+// .value-muted { color: #e0e6ed; }
+// .value-highlight { color: #00e5ff; text-shadow: 0 0 10px rgba(0, 229, 255, 0.3); }
+
+// /* Profit and Loss Colors */
+// .profit { color: #00ff88 !important; text-shadow: 0 0 10px rgba(0, 255, 136, 0.2); }
+// .loss { color: #ff4d4d !important; text-shadow: 0 0 10px rgba(255, 77, 77, 0.2); }
+
+// .percent {
+//   font-size: 1.2rem;
+//   font-weight: 600;
+//   opacity: 0.9;
+// }
+
+// /* ==========================================
+//    INDIVIDUAL FUND CARDS
+//    ========================================== */
+// .section-title {
+//   font-size: 1.25rem;
+//   color: #8bb3db;
+//   margin-bottom: 16px;
+//   text-transform: uppercase;
+//   letter-spacing: 1px;
+// }
+
+// .holdings-list {
+//   display: flex;
+//   flex-direction: column;
+//   gap: 16px;
+// }
+
+// .holding-card {
+//   background-color: rgba(10, 27, 53, 0.6);
+//   border: 1px solid rgba(0, 180, 216, 0.2);
+//   border-radius: 12px;
+//   padding: 20px 24px;
+//   transition: all 0.3s ease;
+// }
+
+// .holding-card:hover {
+//   background-color: rgba(10, 27, 53, 0.9);
+//   border-color: #00e5ff;
+//   transform: translateY(-2px);
+//   box-shadow: 0 4px 16px rgba(0, 229, 255, 0.1);
+// }
+
+// .card-header {
+//   display: flex;
+//   justify-content: space-between;
+//   align-items: flex-start;
+//   margin-bottom: 16px;
+//   border-bottom: 1px dashed rgba(0, 180, 216, 0.2);
+//   padding-bottom: 12px;
+// }
+
+// .fund-name {
+//   margin: 0;
+//   font-size: 1.15rem;
+//   font-weight: 700;
+//   color: #ffffff;
+// }
+
+// .badge {
+//   background-color: rgba(0, 229, 255, 0.1);
+//   color: #00e5ff;
+//   padding: 4px 10px;
+//   border-radius: 20px;
+//   font-size: 0.75rem;
+//   font-weight: 600;
+//   text-transform: uppercase;
+// }
+
+// .card-body {
+//   display: grid;
+//   grid-template-columns: repeat(4, 1fr);
+//   gap: 16px;
+// }
+
+// .data-column {
+//   display: flex;
+//   flex-direction: column;
+//   gap: 6px;
+// }
+
+// .right-align {
+//   align-items: flex-end;
+//   text-align: right;
+// }
+
+// .label {
+//   font-size: 0.8rem;
+//   color: #8bb3db;
+//   text-transform: uppercase;
+//   letter-spacing: 0.5px;
+// }
+
+// .value {
+//   font-size: 1rem;
+//   font-weight: 600;
+// }
+
+
+*, *::before, *::after { box-sizing: border-box; }
+
+/* Container Layout */
+.holdings-container {
+  padding: 40px 24px;
+  max-width: 900px;
+  margin: 0 auto;
+  min-height: calc(100vh - 100px);
+  background-color: #061121;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #ffffff;
+}
+
+/* ==========================================
+   PORTFOLIO SUMMARY BOARD
+   ========================================== */
+.portfolio-summary {
+  background: linear-gradient(145deg, #0a1b35 0%, #071326 100%);
+  border: 1px solid #00b4d8;
+  border-radius: 16px;
+  padding: 24px 32px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 32px rgba(0, 180, 216, 0.15), 
+              inset 0 0 15px rgba(0, 229, 255, 0.05);
+}
+
+.portfolio-summary h2 { margin: 0 0 20px 0; font-size: 1.5rem; letter-spacing: 0.5px; border-bottom: 1px solid rgba(0, 180, 216, 0.3); padding-bottom: 12px; }
+.summary-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 24px; }
+.summary-box { display: flex; flex-direction: column; gap: 8px; }
+.summary-box h3 { margin: 0; font-size: 1.8rem; font-weight: 800; }
+
+.value-muted { color: #e0e6ed; }
+.value-highlight { color: #00e5ff; text-shadow: 0 0 10px rgba(0, 229, 255, 0.3); }
+
+/* Profit and Loss Colors */
+.profit { color: #00ff88 !important; text-shadow: 0 0 10px rgba(0, 255, 136, 0.2); }
+.loss { color: #ff4d4d !important; text-shadow: 0 0 10px rgba(255, 77, 77, 0.2); }
+.percent { font-size: 1.2rem; font-weight: 600; opacity: 0.9; }
+
+/* ==========================================
+   INDIVIDUAL FUND CARDS
+   ========================================== */
+.section-title {
+  font-size: 1.25rem;
+  color: #8bb3db;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.holdings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.holding-card {
+  background: linear-gradient(145deg, rgba(10, 27, 53, 0.6) 0%, rgba(7, 19, 38, 0.8) 100%);
+  border: 1px solid rgba(0, 180, 216, 0.2);
+  border-radius: 12px;
+  padding: 20px 24px;
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+}
+
+.holding-card:hover {
+  border-color: rgba(0, 229, 255, 0.5);
+  background: linear-gradient(145deg, rgba(10, 27, 53, 0.8) 0%, rgba(7, 19, 38, 0.95) 100%);
+  box-shadow: 0 4px 20px rgba(0, 229, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+  border-bottom: 1px dashed rgba(0, 180, 216, 0.2);
+  padding-bottom: 12px;
+}
+
+.fund-name { margin: 0; font-size: 1.15rem; font-weight: 700; color: #ffffff; }
+
+.badge {
+  background-color: rgba(0, 229, 255, 0.1);
+  color: #00e5ff;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.card-body {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.data-column { display: flex; flex-direction: column; gap: 6px; }
+.right-align { align-items: flex-end; text-align: right; }
+.label { font-size: 0.8rem; color: #8bb3db; text-transform: uppercase; letter-spacing: 0.5px; }
+.value { font-size: 1rem; font-weight: 600; }
+
+/* ==========================================
+   EXPANDING ACTION DRAWER
+   ========================================== */
+.action-drawer {
+  display: flex;
+  gap: 16px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px dashed rgba(0, 180, 216, 0.3);
+  /* This animation creates the smooth drop-down effect */
+  animation: expandDrawer 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  transform-origin: top;
+}
+
+@keyframes expandDrawer {
+  0% { opacity: 0; transform: scaleY(0.8) translateY(-10px); }
+  100% { opacity: 1; transform: scaleY(1) translateY(0); }
+}
+
+.btn-action {
+  flex: 1;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+/* Neon Green Buy Button */
+.btn-action.btn-buy {
+  background-color: rgba(0, 255, 136, 0.05);
+  color: #00ff88;
+  border: 1px solid rgba(0, 255, 136, 0.3);
+}
+
+.btn-action.btn-buy:hover {
+  background-color: rgba(0, 255, 136, 0.15);
+  border-color: #00ff88;
+  box-shadow: 0 0 15px rgba(0, 255, 136, 0.25);
+  transform: translateY(-2px);
+}
+
+/* Neon Red Sell Button */
+.btn-action.btn-sell {
+  background-color: rgba(255, 77, 77, 0.05);
+  color: #ff4d4d;
+  border: 1px solid rgba(255, 77, 77, 0.3);
+}
+
+.btn-action.btn-sell:hover {
+  background-color: rgba(255, 77, 77, 0.15);
+  border-color: #ff4d4d;
+  box-shadow: 0 0 15px rgba(255, 77, 77, 0.25);
+  transform: translateY(-2px);
+}

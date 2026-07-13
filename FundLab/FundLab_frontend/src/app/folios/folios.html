@@ -1,0 +1,71 @@
+<div class="folios-container">
+  
+  <div class="header-section">
+    <div>
+      <h2 class="page-title">My Folios</h2>
+      <p class="subtitle">Manage your investment accounts</p>
+    </div>
+    
+    <button class="btn-create" (click)="toggleCreateForm()">
+      {{ isCreatingFolio ? 'Cancel' : '+ Create New Folio' }}
+    </button>
+  </div>
+
+  @if (isCreatingFolio) {
+    <div class="form-card">
+      <h3>Create a New Folio</h3>
+      <p class="instruction-text">A folio acts as an account number for your mutual fund investments.</p>
+      
+      <form [formGroup]="createForm" (ngSubmit)="submitNewFolio()">
+        <div class="form-group">
+          <label for="folio_name">Folio Name (e.g., Retirement Fund)</label>
+          <input 
+            type="text" 
+            id="folio_name" 
+            formControlName="folio_name" 
+            placeholder="Enter a recognizable name..." 
+            class="custom-input"
+          >
+        </div>
+
+        @if (errorMessage) { <p class="error-text">{{ errorMessage }}</p> }
+        @if (successMessage) { <p class="success-text">{{ successMessage }}</p> }
+
+        <button type="submit" class="btn-submit">Submit Application</button>
+      </form>
+    </div>
+  }
+
+  @if (!isCreatingFolio) {
+    @if (isLoading) {
+      <p class="loading-text">Loading your folios...</p>
+    } @else if (folios.length === 0) {
+      <div class="empty-state">
+        <p>You don't have any folios yet.</p>
+        <button class="btn-create" (click)="toggleCreateForm()">Create your first Folio</button>
+      </div>
+    } @else {
+      <div class="folio-grid">
+        @for (folio of folios; track folio.folio_id) {
+          <div class="folio-card">
+            <div class="card-header">
+              <h4>{{ folio.folio_name }}</h4>
+            </div>
+            
+            <div class="card-body">
+              <div class="info-row">
+                <span class="label">Folio ID</span>
+                <span class="value highlight">#{{ folio.folio_id }}</span>
+              </div>
+              <div class="info-row">
+                <span class="label">Status</span>
+                <span class="badge-active">Active</span>
+              </div>
+            </div>
+          </div>
+        }
+      </div>
+    }
+  }
+
+</div>

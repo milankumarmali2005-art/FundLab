@@ -1,0 +1,159 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+.wallet-container {
+  padding: 40px 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+  min-height: calc(100vh - 80px);
+  background-color: #061121;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #ffffff;
+}
+
+/* ==========================================
+   HEADER SECTION (Same as Folios)
+   ========================================== */
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  border-bottom: 1px solid rgba(0, 180, 216, 0.3);
+  padding-bottom: 20px;
+  margin-bottom: 32px;
+}
+
+.page-title { margin: 0 0 8px 0; font-size: 2rem; font-weight: 800; color: #ffffff; }
+.subtitle { margin: 0; color: #8bb3db; font-size: 1rem; }
+
+.btn-create {
+  background-color: #00b4d8;
+  color: #061121;
+  border: 1px solid #00b4d8;
+  padding: 10px 24px;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.btn-create:hover {
+  background-color: #00e5ff;
+  box-shadow: 0 0 16px rgba(0, 229, 255, 0.4);
+}
+
+/* ==========================================
+   FORM CARD (State 1 - PIN Entry)
+   ========================================== */
+.form-card {
+  background: linear-gradient(145deg, #0a1b35 0%, #071326 100%);
+  border: 1px solid #00b4d8;
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 500px; /* Slightly narrower for PIN entry */
+  margin: 0 auto;
+  box-shadow: 0 8px 32px rgba(0, 180, 216, 0.15);
+}
+
+.form-card h3 { margin: 0 0 8px 0; color: #00e5ff; font-size: 1.5rem; text-align: center; }
+.instruction-text { color: #8bb3db; font-size: 0.95rem; margin-bottom: 24px; text-align: center; }
+
+.form-group { display: flex; flex-direction: column; gap: 8px; margin-bottom: 24px; }
+.form-group label { color: #8bb3db; font-size: 0.85rem; font-weight: 600; text-transform: uppercase; text-align: center; }
+
+.custom-input {
+  background-color: rgba(10, 27, 53, 0.6);
+  border: 1px solid rgba(0, 180, 216, 0.4);
+  color: #ffffff;
+  padding: 14px 16px;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: all 0.3s ease;
+}
+.custom-input:focus { border-color: #00e5ff; box-shadow: 0 0 12px rgba(0, 229, 255, 0.2); }
+
+/* Center text for the PIN input to make it look like a password field */
+.pin-input {
+  text-align: center;
+  font-size: 1.5rem;
+  letter-spacing: 4px;
+}
+
+.btn-submit {
+  width: 100%;
+  background-color: transparent;
+  color: #00e5ff;
+  border: 1px solid #00b4d8;
+  padding: 14px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+.btn-submit:hover { background-color: rgba(0, 180, 216, 0.15); }
+
+/* ==========================================
+   BALANCE DISPLAY (State 2)
+   ========================================== */
+.balance-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.folio-card {
+  background-color: rgba(10, 27, 53, 0.6);
+  border: 1px solid rgba(0, 180, 216, 0.3);
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px;
+  transition: all 0.3s ease;
+}
+
+.folio-card:hover {
+  border-color: #00e5ff;
+  box-shadow: 0 8px 24px rgba(0, 229, 255, 0.15);
+}
+
+.card-header { 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px; 
+  border-bottom: 1px dashed rgba(0, 180, 216, 0.2); 
+  padding-bottom: 16px;
+}
+.card-header h4 { margin: 0; font-size: 1.1rem; font-weight: 600; color: #8bb3db; text-transform: uppercase; letter-spacing: 1px;}
+
+.badge-active {
+  background-color: rgba(0, 255, 136, 0.15);
+  color: #00ff88;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.balance-amount { 
+  margin: 0; 
+  font-size: 3.5rem; 
+  font-weight: 800; 
+  color: #00e5ff; 
+  text-align: center;
+  text-shadow: 0 0 15px rgba(0, 229, 255, 0.3);
+  padding: 20px 0;
+}
+
+.card-footer { margin-top: 16px; padding-top: 16px; border-top: 1px dashed rgba(0, 180, 216, 0.2); text-align: center; }
+.btn-text { background: none; border: none; color: #8bb3db; font-weight: 600; cursor: pointer; text-transform: uppercase; font-size: 0.85rem;}
+.btn-text:hover { color: #ffffff; text-decoration: underline; }
+
+/* Utilities */
+.error-text { color: #ff4d4d; font-size: 0.9rem; text-align: center; margin-bottom: 16px; }

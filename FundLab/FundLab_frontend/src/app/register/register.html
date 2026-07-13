@@ -1,0 +1,23 @@
+<div class="login-container">
+ 
+  <form [formGroup]="register" (ngSubmit)="onSubmit()">
+     <h2>Register</h2>
+    <div>
+      <label for="email">Email:</label>
+      <input id="email" type="email" formControlName="email" placeholder="user@fundlab.com">
+    </div>
+
+    <div>
+      <label for="password">Password:</label>
+      <input id="password" type="password" formControlName="password" placeholder="••••••••">
+    </div>
+
+    s
+
+    <div class="button-group">
+      <button type="submit" id="submit">Register</button>
+      <button type="button" id="register" (click)="login()">Login</button>
+    </div>
+
+  </form>
+</div>

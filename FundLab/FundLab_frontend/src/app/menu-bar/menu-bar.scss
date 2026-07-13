@@ -1,0 +1,94 @@
+/* Main Navigation Bar Container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background: linear-gradient(180deg, #061121 0%, #0a1b35 100%);
+  border-bottom: 1px solid rgba(0, 180, 216, 0.3);
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+.brand-img{
+    display: flex;
+}
+/* Brand/Logo Styling */
+.navbar-brand .brand-text {
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+}
+
+.navbar-brand .highlight {
+  color: #00e5ff; /* Matches the neon cyan of the flask */
+}
+
+/* Navigation Links */
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 40px;
+}
+
+.nav-item{
+
+  color: #8bb3db; /* Muted blue for unselected state */
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+
+}
+.nav-link {
+  color: #8bb3db; /* Muted blue for unselected state */
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.nav-link:hover, 
+.nav-link.active {
+  color: #00e5ff;
+  text-shadow: 0 0 10px rgba(0, 229, 255, 0.5); /* Glowing effect on hover */
+}
+
+.nav-item:hover{
+   color: #00e5ff;
+  text-shadow: 0 0 10px rgba(0, 229, 255, 0.5);
+}
+
+
+
+/* Call to Action Button */
+.btn-login {
+  background-color: transparent;
+  color: #00e5ff;
+  background-color: rgba(0, 180, 216, 0.15);
+  border: 2px solid #00e5ff;
+  padding: 10px 10px;
+  border-radius: 50%;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.3s ease;
+}
+
+.btn-login:hover {
+  background-color: rgba(0, 180, 216, 0.15);
+  box-shadow: 0 0 16px rgba(0, 180, 216, 0.4);
+  transform: translateY(-2px);
+}
+

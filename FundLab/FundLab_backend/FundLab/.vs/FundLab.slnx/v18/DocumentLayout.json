@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\prep\\angular\\FundLab\\FundLab_backend\\FundLab\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6E8E47DE-F3E1-4795-BDCD-453776C669FD}|FundLab\\FundLab.csproj|d:\\prep\\angular\\fundlab\\fundlab_backend\\fundlab\\fundlab\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6E8E47DE-F3E1-4795-BDCD-453776C669FD}|FundLab\\FundLab.csproj|solutionrelative:fundlab\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E8E47DE-F3E1-4795-BDCD-453776C669FD}|FundLab\\FundLab.csproj|d:\\prep\\angular\\fundlab\\fundlab_backend\\fundlab\\fundlab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6E8E47DE-F3E1-4795-BDCD-453776C669FD}|FundLab\\FundLab.csproj|solutionrelative:fundlab\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6E8E47DE-F3E1-4795-BDCD-453776C669FD}|FundLab\\FundLab.csproj|d:\\prep\\angular\\fundlab\\fundlab_backend\\fundlab\\fundlab\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6E8E47DE-F3E1-4795-BDCD-453776C669FD}|FundLab\\FundLab.csproj|solutionrelative:fundlab\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\prep\\angular\\FundLab\\FundLab_backend\\FundLab\\FundLab\\appsettings.json",
+              "RelativeDocumentMoniker": "FundLab\\appsettings.json",
+              "ToolTip": "D:\\prep\\angular\\FundLab\\FundLab_backend\\FundLab\\FundLab\\appsettings.json",
+              "RelativeToolTip": "FundLab\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-13T13:00:00.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\prep\\angular\\FundLab\\FundLab_backend\\FundLab\\FundLab\\Program.cs",
+              "RelativeDocumentMoniker": "FundLab\\Program.cs",
+              "ToolTip": "D:\\prep\\angular\\FundLab\\FundLab_backend\\FundLab\\FundLab\\Program.cs",
+              "RelativeToolTip": "FundLab\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T12:59:29.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\prep\\angular\\FundLab\\FundLab_backend\\FundLab\\FundLab\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "FundLab\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\prep\\angular\\FundLab\\FundLab_backend\\FundLab\\FundLab\\Properties\\launchSettings.json",
+              "RelativeToolTip": "FundLab\\Properties\\launchSettings.json",
+              "ViewState": "AgIAACYAAAAAAAAAAAAkwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-07-13T12:58:20.563Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
