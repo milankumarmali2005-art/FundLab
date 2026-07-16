@@ -280,8 +280,15 @@ namespace portfolioTracker.BL
                 con.Open();
                 int row = cmd.ExecuteNonQuery();
 
-
-                return true;
+                if (row > 0)
+                {
+                    return true;
+                }
+                else
+                {
+                    return false;
+                }
+                
 
 
             }
@@ -373,7 +380,9 @@ namespace portfolioTracker.BL
                         holding.invested_amount = Convert.ToDecimal(dr["invested_amount"]);
                         holding.units = Convert.ToDecimal(dr["units"]);
                         holding.current_value = Convert.ToDecimal(dr["current_value"]);
-                   
+                        holding.folio_name = Convert.ToString(dr["folio_name"]);
+                        holding.scheme_name = Convert.ToString(dr["scheme_name"]);
+
 
                         holdings.Add(holding);
                     }

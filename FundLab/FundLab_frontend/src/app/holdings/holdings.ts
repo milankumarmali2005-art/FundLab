@@ -10,6 +10,9 @@ export interface ApiHolding {
   invested_amount: number;
   units: number;
   current_value: number;
+  folio_name: string;
+  scheme_name: string;
+ 
   
   // These will be calculated dynamically on the frontend
   calculated_returns?: number;
@@ -96,6 +99,7 @@ export class Holdings implements OnInit{
   this.router.navigate(['/invest'], { state: { data: scheme } });
 }
 sell(scheme: any) {
+  console.log(scheme);
   this.router.navigate(['/sell'], { state: { data: scheme } });
 }
 toggle(){

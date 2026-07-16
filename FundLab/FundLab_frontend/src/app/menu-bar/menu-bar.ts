@@ -7,7 +7,7 @@ import { waitForDebugger } from 'inspector/promises';
 
 @Component({
   selector: 'app-menu-bar',
-  imports: [RouterLink],
+  imports: [],
   templateUrl: './menu-bar.html',
   styleUrl: './menu-bar.scss',
 })

@@ -46,3 +46,4 @@ D:\prep\angular\FundLab\FundLab_backend\FundLab\FundLab\obj\Debug\net10.0\refint
 D:\prep\angular\FundLab\FundLab_backend\FundLab\FundLab\obj\Debug\net10.0\FundLab.pdb
 D:\prep\angular\FundLab\FundLab_backend\FundLab\FundLab\obj\Debug\net10.0\FundLab.genruntimeconfig.cache
 D:\prep\angular\FundLab\FundLab_backend\FundLab\FundLab\obj\Debug\net10.0\ref\FundLab.dll
+D:\prep\angular\FundLab\FundLab_backend\FundLab\FundLab\obj\Debug\net10.0\FundLab.sourcelink.json

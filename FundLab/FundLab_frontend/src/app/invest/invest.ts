@@ -97,6 +97,12 @@ schemeData: any = null;
         this.errorMessage = 'Transaction failed. Please verify your T-PIN and balance.';
         this.isLoading = false;
       }
+     
     });
+    setTimeout(() => {
+          this.router.navigate(['/holdings']);
+        }, 1500);
+    
+
   }
 }

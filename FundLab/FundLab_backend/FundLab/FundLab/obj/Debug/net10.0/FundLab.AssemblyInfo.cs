@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FundLab")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+924e20edc3e231a343a66cae83c847c76a4f2923")]
 [assembly: System.Reflection.AssemblyProductAttribute("FundLab")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FundLab")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

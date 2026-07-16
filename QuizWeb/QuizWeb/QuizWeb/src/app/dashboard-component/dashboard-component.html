@@ -1,0 +1,12 @@
+<div class="text-center">
+  <h2>Select a Quiz Category</h2>
+  <div class="grid">
+    
+    @for (cat of categories; track cat.id) {
+      <div class="card" (click)="play(cat.apiCategoryId, cat.id)">
+        <h3>{{ cat.name }}</h3>
+      </div>
+    }
+
+  </div>
+</div>

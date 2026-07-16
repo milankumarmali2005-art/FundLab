@@ -56,4 +56,7 @@ export class Apicall {
   addBalance(data: any){
     return this.http.post(`${this.apiUrl}/addMoney`,data);
   }
+  sell(data: any){
+    return this.http.post(`${this.apiUrl}/SellMF`,data);
+  }
 }

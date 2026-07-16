@@ -1,0 +1,54 @@
+<div class="invest-container">
+  <div class="invest-card">
+    
+    <div class="invest-header">
+      <h2>Sell Fund</h2>
+      <h3 class="scheme-highlight">{{ schemeData.scheme_name }}</h3>
+      <h5 class="scheme-highlight">{{ schemeData.folio_name }}</h5>
+      <div class="nav-info">
+        <span class="label">Current Value:</span>
+        <span class="value">₹{{ schemeData.current_value }}</span>
+       
+        
+      </div>
+    </div>
+
+    <form [formGroup]="investForm" (ngSubmit)="submitInvestment()" class="invest-body">
+      
+      
+
+      <div class="form-group">
+        <label for="amount"> Amount (₹)</label>
+        <input 
+          type="number" 
+          id="amount" 
+          formControlName="amount" 
+          placeholder="Enter amount..." 
+          class="custom-input"
+        >
+      </div>
+
+      <div class="form-group">
+        <label for="tpin">Transaction PIN</label>
+        <input 
+          type="password" 
+          id="tpin" 
+          formControlName="tpin" 
+          placeholder="••••" 
+          maxlength="6"
+          class="custom-input"
+        >
+      </div>
+
+      @if (errorMessage) { <p class="error-text">{{ errorMessage }}</p> }
+      @if (successMessage) { <p class="success-text">{{ successMessage }}</p> }
+
+      <div class="action-group">
+        <button type="submit" class="btn-submit" [disabled]="isLoading">
+          {{ isLoading ? 'Processing...' : 'Confirm Sell' }}
+        </button>
+      </div>
+
+    </form>
+  </div>
+</div>

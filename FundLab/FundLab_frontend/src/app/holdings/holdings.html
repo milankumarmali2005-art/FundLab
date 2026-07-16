@@ -27,8 +27,8 @@
     @for (fund of holdingsData; track fund.holding_id) {
       <div class="holding-card" (click)="toggle()" style="cursor: pointer;">
         <div class="card-header">
-          <h4 class="fund-name">Scheme Code: {{ fund.scheme_code }}</h4>
-          <span class="badge">Folio: {{ fund.folio_id }}</span>
+          <h4 class="fund-name">Scheme Name: {{ fund.scheme_name }}</h4>
+          <span class="badge">Folio: {{ fund.folio_name }}</span>
         
         </div>
         

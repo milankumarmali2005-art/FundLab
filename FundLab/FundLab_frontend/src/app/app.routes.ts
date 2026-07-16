@@ -10,6 +10,7 @@ import { Wallet } from './wallet/wallet';
 import { Holdings } from './holdings/holdings';
 import { Invest } from './invest/invest';
 import { Folios } from './folios/folios';
+import { SellMF } from './sell-mf/sell-mf';
 
 
 
@@ -24,5 +25,6 @@ export const routes: Routes = [
     {path:'holdings', component:Holdings, canActivate: [authGuard]},
     {path:'invest', component:Invest, canActivate: [authGuard]},
     {path:'folios', component:Folios, canActivate: [authGuard]},
+    {path:'sell',component:SellMF, canActivate: [authGuard]},
     {path:'**',component:Login}
 ];

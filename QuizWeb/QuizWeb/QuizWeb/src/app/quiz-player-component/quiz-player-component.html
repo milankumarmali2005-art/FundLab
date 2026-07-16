@@ -1,0 +1,24 @@
+<div class="card">
+  
+  @if (!isFinished && questions.length > 0) {
+    <div>
+      <span class="badge">Q {{ currentIndex + 1 }} / 10</span>
+      <h3 [innerHTML]="questions[currentIndex].question"></h3>
+      
+      <div class="options">
+        @for (opt of options; track opt) {
+          <button class="btn-option" (click)="selectAnswer(opt)" [innerHTML]="opt"></button>
+        }
+      </div>
+    </div>
+  }
+
+  @if (isFinished) {
+    <div class="text-center">
+      <h2>Quiz Complete!</h2>
+      <p class="score-text">Score: {{ score }} / 10</p>
+      <button class="btn-primary" (click)="goHome()">Home</button>
+    </div>
+  }
+
+</div>

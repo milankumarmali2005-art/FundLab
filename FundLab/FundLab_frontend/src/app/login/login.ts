@@ -23,7 +23,11 @@ export class Login{
 
     constructor(private router: Router , private apicall: Apicall , private sd: SaveCredentials){}
  
-
+      ngOnInit() {
+        this.sd.userProfile$.next(null);
+         this.sd.user_id = null;
+         this.sd.login = false;
+      }
      onSubmit() {
       if (this.loginform.valid ) {
             this.apicall.login(this.loginform.value.email).subscribe((data)=>{

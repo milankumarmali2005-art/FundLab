@@ -1,5 +1,5 @@
 <nav class="navbar">
-    <div class="brand-img" (click)="home()">
+    <div class="brand-img" (click)="home()" style="cursor: pointer;">
     <img src="favicon.ico" height="40px" width="40px" >
   <div class="navbar-brand">
     
@@ -9,15 +9,15 @@
 
 
   <ul class="navbar-menu">
-    <li class="nav-item" (click)="home()">Home</li>
-    <li class="nav-item" (click)="holding()">Holding</li>
-    <li class="nav-item" (click)="folio()">Folio</li>
-    <li class="nav-item" (click)="wallet()">Wallet</li>
-    <li class="nav-item" (click)="transaction()"> Transactions</li>
+    <li class="nav-item" (click)="home()" style="cursor: pointer;">Home</li>
+    <li class="nav-item" (click)="holding()" style="cursor: pointer;">Holding</li>
+    <li class="nav-item" (click)="folio()" style="cursor: pointer;">Folio</li>
+    <li class="nav-item" (click)="wallet()" style="cursor: pointer;">Wallet</li>
+    <li class="nav-item" (click)="transaction()" style="cursor: pointer;"> Transactions</li>
   </ul>
   
   <div class="navbar-actions">
-    <button class="btn-login" (click)="profile()">{{ userProfile[0].firstName.charAt(0) }}{{ userProfile[0].lastName.charAt(0) }}</button>
+    <button class="btn-login" (click)="profile()" style="cursor: pointer;">{{ userProfile[0].firstName.charAt(0) }}{{ userProfile[0].lastName.charAt(0) }}</button>
   </div>
 </nav>
 
